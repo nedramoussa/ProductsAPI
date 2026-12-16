@@ -1,0 +1,6 @@
+@APiGateway_HostAddress = http://localhost:5064
+
+GET {{APiGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

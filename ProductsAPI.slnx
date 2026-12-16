@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="APiGateway/APiGateway.csproj" />
+  <Project Path="OrdersAPI/OrdersAPI.csproj" />
+  <Project Path="ProductAPI/ProductAPI.csproj" />
+  <Project Path="Shared/Shared.csproj" />
+</Solution>
